@@ -7,7 +7,7 @@ At this point, you will only be having one branch (main), create a new branch (d
 All your work should done on the develop branch.
 
 #### Commit messages
-see https://github.com/andela/anbu-cfh/wiki/Commit-Message-Convention
+see https://github.com/markeu/on-ramp-edo-workflow/wiki/Commit-Message-Convention
 
 
 ### Push Requests 
