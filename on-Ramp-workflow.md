@@ -17,7 +17,7 @@ On Github, create a Pull Request as specified here.
 https://github.com/markeu/on-ramp-edo-workflow/wiki/Pull-Request-Naming-and-Description-Convention
 
 #### Description: see link below
-https://github.com/andela/anbu-cfh/wiki/Pull-Request-Naming-and-Description-Convention
+https://github.com/markeu/on-ramp-edo-workflow/wiki/Pull-Request-Naming-and-Description-Convention
 
 This will make it easy for the reviewer to comment through your code at one glance as opposed to moving in between your commits.
 
