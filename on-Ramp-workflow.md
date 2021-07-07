@@ -14,7 +14,7 @@ see https://github.com/markeu/on-ramp-edo-workflow/wiki/Commit-Message-Conventio
 When ready for review, push your latest develop branch code to Github.
 On Github, create a Pull Request as specified here.
 
-https://github.com/andela/anbu-cfh/wiki/Pull-Request-Naming-and-Description-Convention
+https://github.com/markeu/on-ramp-edo-workflow/wiki/Pull-Request-Naming-and-Description-Convention
 
 #### Description: see link below
 https://github.com/andela/anbu-cfh/wiki/Pull-Request-Naming-and-Description-Convention
